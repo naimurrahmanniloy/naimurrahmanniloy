@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Naim-Ur-Rahman%20Niloy&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Next.js%20%26%20React%20Enthusiast&descAlignY=55&descSize=18" />
-</div>
-
-<h3 align="center">👋 Hi there! I'm Niloy</h3>
+<h3 align="center">👋 Hi there! I'm Naim-Ur-Rahman Niloy</h3>
 
 ---
 
