@@ -9,7 +9,7 @@ I'm a passionate **Full Stack Developer** from **Dhaka, Bangladesh**, focused on
 - 🔭 Currently working on a **Tourism Website**
 - 🌱 Exploring **Next.js App Router** and **Server Actions**
 - 💡 Learning **backend development** with Node.js & Express
-- 🎯 Goal: Become a confident Full Stack Developer in 2025
+- 🎯 Goal: Become a confident Full Stack Developer 
 
 ---
 
